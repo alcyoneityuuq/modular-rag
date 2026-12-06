@@ -1,6 +1,6 @@
 
+### [中文版](README.zh-CN.md)
 ## Project Overview
-
 
 ** This is a modular RAG framework **
 
