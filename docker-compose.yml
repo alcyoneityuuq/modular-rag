@@ -1,0 +1,12 @@
+services:
+  rag:
+    image: alcyone123/modular-rag:latest
+    container_name: modular-rag
+    ports:
+      - "8002:8002"
+    volumes:
+      - ./db:/app/db
+      - ./document:/app/document
+      - ./log:/app/log
+      - ./config.ini:/app/config.ini
+    restart: unless-stopped
